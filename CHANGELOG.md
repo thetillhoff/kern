@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.29
+
+Updated dependencies.
+
 ## v0.1.28
 
 Updated dependencies.
